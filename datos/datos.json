@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T23:07:27",
+ "actualizado": "2026-12-01T09:41:14",
  "ventana_dias": 28,
  "granos": {
   "ok": true,
@@ -24,11 +24,6 @@
      "estimativo": false
     },
     "serie": [
-     {
-      "fecha": "2026-10-29",
-      "precio": 547000.0,
-      "estimativo": true
-     },
      {
       "fecha": "2026-10-30",
       "precio": 544000.0,
@@ -143,11 +138,6 @@
     },
     "serie": [
      {
-      "fecha": "2026-10-29",
-      "precio": 275400.0,
-      "estimativo": false
-     },
-     {
       "fecha": "2026-10-30",
       "precio": 273300.0,
       "estimativo": true
@@ -260,11 +250,6 @@
      "estimativo": false
     },
     "serie": [
-     {
-      "fecha": "2026-10-29",
-      "precio": 311000.0,
-      "estimativo": false
-     },
      {
       "fecha": "2026-10-30",
       "precio": 312500.0,
@@ -379,11 +364,6 @@
     },
     "serie": [
      {
-      "fecha": "2026-10-29",
-      "precio": 810900.0,
-      "estimativo": true
-     },
-     {
       "fecha": "2026-10-30",
       "precio": 808250.0,
       "estimativo": true
@@ -496,11 +476,6 @@
      "estimativo": true
     },
     "serie": [
-     {
-      "fecha": "2026-10-29",
-      "precio": 285000.0,
-      "estimativo": true
-     },
      {
       "fecha": "2026-10-30",
       "precio": 282125.0,
@@ -653,7 +628,7 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    }
   ],
-  "actualizado": "2026-11-30T23:07:27"
+  "actualizado": "2026-12-01T09:41:14"
  },
  "hacienda": {
   "ok": false,
@@ -1075,6 +1050,6 @@
   ],
   "actualizado": "2026-10-28T00:12:46",
   "error": "HTTPError: HTTP Error 403: Forbidden",
-  "intento": "2026-11-30T23:07:27"
+  "intento": "2026-12-01T09:41:14"
  }
 }
