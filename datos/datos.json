@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T18:37:58",
+ "actualizado": "2026-12-07T23:36:22",
  "ventana_dias": 28,
  "granos": {
   "ok": true,
@@ -24,16 +24,6 @@
      "estimativo": false
     },
     "serie": [
-     {
-      "fecha": "2026-11-03",
-      "precio": 540500.0,
-      "estimativo": false
-     },
-     {
-      "fecha": "2026-11-04",
-      "precio": 540000.0,
-      "estimativo": false
-     },
      {
       "fecha": "2026-11-05",
       "precio": 535000.0,
@@ -148,16 +138,6 @@
     },
     "serie": [
      {
-      "fecha": "2026-11-03",
-      "precio": 272934.0,
-      "estimativo": false
-     },
-     {
-      "fecha": "2026-11-04",
-      "precio": 275500.0,
-      "estimativo": false
-     },
-     {
       "fecha": "2026-11-05",
       "precio": 275000.0,
       "estimativo": false
@@ -270,16 +250,6 @@
      "estimativo": false
     },
     "serie": [
-     {
-      "fecha": "2026-11-03",
-      "precio": 316000.0,
-      "estimativo": false
-     },
-     {
-      "fecha": "2026-11-04",
-      "precio": 315100.0,
-      "estimativo": false
-     },
      {
       "fecha": "2026-11-05",
       "precio": 316519.0,
@@ -394,16 +364,6 @@
     },
     "serie": [
      {
-      "fecha": "2026-11-03",
-      "precio": 794130.0,
-      "estimativo": true
-     },
-     {
-      "fecha": "2026-11-04",
-      "precio": 783870.0,
-      "estimativo": true
-     },
-     {
       "fecha": "2026-11-05",
       "precio": 775932.0,
       "estimativo": true
@@ -516,16 +476,6 @@
      "estimativo": false
     },
     "serie": [
-     {
-      "fecha": "2026-11-03",
-      "precio": 285270.0,
-      "estimativo": true
-     },
-     {
-      "fecha": "2026-11-04",
-      "precio": 277000.0,
-      "estimativo": true
-     },
      {
       "fecha": "2026-11-05",
       "precio": 276570.0,
@@ -678,7 +628,7 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    }
   ],
-  "actualizado": "2026-12-05T18:37:58"
+  "actualizado": "2026-12-07T23:36:22"
  },
  "hacienda": {
   "ok": false,
@@ -1100,6 +1050,6 @@
   ],
   "actualizado": "2026-10-28T00:12:46",
   "error": "HTTPError: HTTP Error 403: Forbidden",
-  "intento": "2026-12-05T18:37:58"
+  "intento": "2026-12-07T23:36:22"
  }
 }
