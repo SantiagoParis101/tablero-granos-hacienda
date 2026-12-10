@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T05:16:47",
+ "actualizado": "2026-12-10T00:35:57",
  "ventana_dias": 28,
  "granos": {
   "ok": true,
@@ -7,19 +7,19 @@
   "url": "https://www.cac.bcr.com.ar/es/precios-de-pizarra",
   "fuente_control": "Bolsa de Comercio de Rosario — Cotizaciones Locales",
   "url_control": "https://www.bcr.com.ar/es/mercados/mercado-de-granos/cotizaciones/cotizaciones-locales-0",
-  "rueda": "2026-12-03",
+  "rueda": "2026-12-04",
   "tc_bna": null,
   "items": [
    {
     "nombre": "Soja",
     "unidad": "$/t",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "precio": 575000.0,
     "firmeza": "definitivo",
     "sin_cotizacion": false,
-    "usd": 357.36,
+    "usd": 356.7,
     "anterior": {
-     "fecha": "2026-12-02",
+     "fecha": "2026-12-03",
      "precio": 575000.0,
      "estimativo": false
     },
@@ -108,6 +108,11 @@
       "fecha": "2026-12-03",
       "precio": 575000.0,
       "estimativo": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "precio": 575000.0,
+      "estimativo": false
      }
     ],
     "var_abs": 0.0,
@@ -116,14 +121,14 @@
    {
     "nombre": "Maíz",
     "unidad": "$/t",
-    "fecha": "2026-12-03",
-    "precio": 288000.0,
+    "fecha": "2026-12-04",
+    "precio": 290000.0,
     "firmeza": "definitivo",
     "sin_cotizacion": false,
-    "usd": 178.99,
+    "usd": 179.9,
     "anterior": {
-     "fecha": "2026-12-02",
-     "precio": 282660.0,
+     "fecha": "2026-12-03",
+     "precio": 288000.0,
      "estimativo": false
     },
     "serie": [
@@ -211,22 +216,27 @@
       "fecha": "2026-12-03",
       "precio": 288000.0,
       "estimativo": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "precio": 290000.0,
+      "estimativo": false
      }
     ],
-    "var_abs": 5340.0,
-    "var_pct": 1.8891954998938587
+    "var_abs": 2000.0,
+    "var_pct": 0.694444444444442
    },
    {
     "nombre": "Trigo",
     "unidad": "$/t",
-    "fecha": "2026-12-03",
-    "precio": 318600.0,
+    "fecha": "2026-12-04",
+    "precio": 322400.0,
     "firmeza": "definitivo",
     "sin_cotizacion": false,
-    "usd": 198.01,
+    "usd": 200.0,
     "anterior": {
-     "fecha": "2026-12-02",
-     "precio": 313170.0,
+     "fecha": "2026-12-03",
+     "precio": 318600.0,
      "estimativo": false
     },
     "serie": [
@@ -314,22 +324,27 @@
       "fecha": "2026-12-03",
       "precio": 318600.0,
       "estimativo": false
+     },
+     {
+      "fecha": "2026-12-04",
+      "precio": 322400.0,
+      "estimativo": false
      }
     ],
-    "var_abs": 5430.0,
-    "var_pct": 1.733882555800359
+    "var_abs": 3800.0,
+    "var_pct": 1.1927181418706745
    },
    {
     "nombre": "Girasol",
     "unidad": "$/t",
-    "fecha": "2026-12-03",
-    "precio": 716000.0,
-    "firmeza": "estimativo",
-    "sin_cotizacion": true,
-    "usd": 445.0,
+    "fecha": "2026-12-04",
+    "precio": 693160.0,
+    "firmeza": "definitivo",
+    "sin_cotizacion": false,
+    "usd": 430.0,
     "anterior": {
-     "fecha": "2026-12-02",
-     "precio": 722700.0,
+     "fecha": "2026-12-03",
+     "precio": 716000.0,
      "estimativo": true
     },
     "serie": [
@@ -417,23 +432,28 @@
       "fecha": "2026-12-03",
       "precio": 716000.0,
       "estimativo": true
+     },
+     {
+      "fecha": "2026-12-04",
+      "precio": 693160.0,
+      "estimativo": false
      }
     ],
-    "var_abs": -6700.0,
-    "var_pct": -0.9270790092707926
+    "var_abs": -22840.0,
+    "var_pct": -3.1899441340782153
    },
    {
     "nombre": "Sorgo",
     "unidad": "$/t",
-    "fecha": "2026-12-03",
-    "precio": 297670.0,
+    "fecha": "2026-12-04",
+    "precio": 298220.0,
     "firmeza": "estimativo",
     "sin_cotizacion": true,
     "usd": 185.0,
     "anterior": {
-     "fecha": "2026-12-02",
-     "precio": 297110.0,
-     "estimativo": false
+     "fecha": "2026-12-03",
+     "precio": 297670.0,
+     "estimativo": true
     },
     "serie": [
      {
@@ -520,15 +540,20 @@
       "fecha": "2026-12-03",
       "precio": 297670.0,
       "estimativo": true
+     },
+     {
+      "fecha": "2026-12-04",
+      "precio": 298220.0,
+      "estimativo": true
      }
     ],
-    "var_abs": 560.0,
-    "var_pct": 0.18848238026321074
+    "var_abs": 550.0,
+    "var_pct": 0.18476836765546345
    }
   ],
   "controles": [
    {
-    "que": "Soja: pizarra del día vs. consulta histórica (2026-12-03)",
+    "que": "Soja: pizarra del día vs. consulta histórica (2026-12-04)",
     "ok": true,
     "detalle": "pizarra $575,000.00 · histórico $575,000.00"
    },
@@ -538,9 +563,9 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    },
    {
-    "que": "Maíz: pizarra del día vs. consulta histórica (2026-12-03)",
+    "que": "Maíz: pizarra del día vs. consulta histórica (2026-12-04)",
     "ok": true,
-    "detalle": "pizarra $288,000.00 · histórico $288,000.00"
+    "detalle": "pizarra $290,000.00 · histórico $290,000.00"
    },
    {
     "que": "Maíz: Cámara vs. Bolsa de Comercio de Rosario",
@@ -548,9 +573,9 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    },
    {
-    "que": "Trigo: pizarra del día vs. consulta histórica (2026-12-03)",
+    "que": "Trigo: pizarra del día vs. consulta histórica (2026-12-04)",
     "ok": true,
-    "detalle": "pizarra $318,600.00 · histórico $318,600.00"
+    "detalle": "pizarra $322,400.00 · histórico $322,400.00"
    },
    {
     "que": "Trigo: Cámara vs. Bolsa de Comercio de Rosario",
@@ -558,9 +583,9 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    },
    {
-    "que": "Girasol: pizarra del día vs. consulta histórica (2026-12-03)",
+    "que": "Girasol: pizarra del día vs. consulta histórica (2026-12-04)",
     "ok": true,
-    "detalle": "pizarra $716,000.00 · histórico $716,000.00"
+    "detalle": "pizarra $693,160.00 · histórico $693,160.00"
    },
    {
     "que": "Girasol: Cámara vs. Bolsa de Comercio de Rosario",
@@ -568,9 +593,9 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    },
    {
-    "que": "Sorgo: pizarra del día vs. consulta histórica (2026-12-03)",
+    "que": "Sorgo: pizarra del día vs. consulta histórica (2026-12-04)",
     "ok": true,
-    "detalle": "pizarra $297,670.00 · histórico $297,670.00"
+    "detalle": "pizarra $298,220.00 · histórico $298,220.00"
    },
    {
     "que": "Sorgo: Cámara vs. Bolsa de Comercio de Rosario",
@@ -578,7 +603,7 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    }
   ],
-  "actualizado": "2026-12-09T05:16:47"
+  "actualizado": "2026-12-10T00:35:57"
  },
  "hacienda": {
   "ok": false,
@@ -1000,6 +1025,6 @@
   ],
   "actualizado": "2026-10-28T00:12:46",
   "error": "HTTPError: HTTP Error 403: Forbidden",
-  "intento": "2026-12-09T05:16:47"
+  "intento": "2026-12-10T00:35:57"
  }
 }
