@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:42:25",
+ "actualizado": "2027-01-01T01:46:34",
  "ventana_dias": 28,
  "granos": {
   "ok": true,
@@ -628,7 +628,7 @@
     "detalle": "5 de 5 ruedas comunes coinciden"
    }
   ],
-  "actualizado": "2026-12-31T17:42:25"
+  "actualizado": "2027-01-01T01:46:34"
  },
  "hacienda": {
   "ok": false,
@@ -1050,6 +1050,6 @@
   ],
   "actualizado": "2026-10-28T00:12:46",
   "error": "HTTPError: HTTP Error 403: Forbidden",
-  "intento": "2026-12-31T17:42:25"
+  "intento": "2027-01-01T01:46:34"
  }
 }
